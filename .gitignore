@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+dist
+.cache
+tmp
+renders
+chrome-devtools-mcp-ref
+upstream-remotion
